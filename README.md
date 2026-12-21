@@ -60,7 +60,7 @@ I'm a DevOps Engineer and Full-Stack Developer with a strong focus on designing 
 ## 📫 Let's Connect
 
 <!-- - 💼 [LinkedIn](https://www.linkedin.com/in/allanbinga) -->
-<!-- - 🌐 [Portfolio](https://allanbinga.dev) -->
+<!-- - 🌐 [Portfolio](https://portfolio.skirill.org) -->
 
 - 🐦 [Twitter / X](https://x.com/B1nga__)
 
