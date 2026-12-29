@@ -30,13 +30,13 @@ I'm a DevOps and Backend Engineer focused on shipping secure, reliable backend m
 
 ![Currently learning Go](https://skillicons.dev/icons?i=go&perline=1)
 
----
+<!-- ---
 
 ## Stats
 
 <p align="center"><img src="https://streak-stats.demolab.com/?user=DevBingaCodes&theme=radical&hide_border=true" width="32%" height="195" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevBingaCodes&layout=compact&theme=radical&hide_border=true&card_height=195" width="32%" height="195" /><img src="https://github-readme-stats.vercel.app/api?username=DevBingaCodes&show_icons=true&theme=radical&hide_border=true&card_height=195" width="32%" height="195" /></p>
 
----
+--- -->
 
 ##  Let's Connect
 
